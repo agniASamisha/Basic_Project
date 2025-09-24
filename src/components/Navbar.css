@@ -1,0 +1,90 @@
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.charts {
+      margin-top: 10px;
+      margin-bottom: 10px;
+      width: 1800px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 15px;
+      color: #fff;
+      font-size: 14px;
+      /* display: flex;
+      justify-content: space-between;
+      align-items: center; */
+    }
+
+  .charts.dark{ background: #052c65;}
+.icons{
+        width: 30px;
+    height: 30px;
+}
+.logo {
+      font-size: 2rem;
+      font-weight: bold;
+      padding: 10px 20px;
+      border-radius: 8px;
+      display: inline-block;
+      transition: all 0.3s ease;
+      font-family: "Segoe UI", sans-serif;
+    }
+ p.light {
+      /* background: #052c65; */
+      color: #fff;
+    }
+
+    /* Dark mode logo */
+    p.dark {
+      background: #fff;
+      color: #052c65;
+      border: 2px solid #052c65;
+    }
+
+    .navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+.navbar ul li {
+  padding: 5px 10px;
+      font-size: 18px;
+    font-weight: bold;
+}
+
+/* ========== Responsive Menu ========== */
+
+/* Hide menu icon on desktop */
+.menu-icon {
+   z-index: 1001;
+  cursor: pointer;
+  color: white;
+}
+@media (max-width: 1800px) { .charts { width: 1500px; } } @media (max-width: 1500px) { .charts { width: 1300px; } } 
+@media (max-width: 1300px) { .charts { width: 1000px; } } @media (max-width: 1000px) { .charts { width: 750px; } }
+/* Small screens */
+@media (max-width: 800px) {
+  .navbar ul {
+    /* hide off-screen by default */
+    flex-direction: column;
+    gap: 20px;
+    position: absolute;
+    top: 60px;        /* just below navbar */
+    right: -250px;    /* hidden */
+    width: 200px;
+    background: #052c65;
+    padding: 20px;
+    border-radius: 8px 0 0 8px;
+    transition: right 0.3s ease;
+  }
+
+  .navbar ul.open {
+    right: 0;
+    z-index: 1;
+  }
+ 
+}

@@ -1,0 +1,17 @@
+ul{
+    padding: 10px;
+    font-size: 19px;
+    font-weight: 700;
+    border: none;
+}
+ul li{
+        margin: 10px;
+    padding: 10px;
+        cursor: pointer;
+    border-radius: 5px;
+    align-items: center;
+}
+.index{
+        margin: 10px;
+    padding: 10px;
+}

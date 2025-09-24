@@ -1,0 +1,28 @@
+.todo-list {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column; /* vertical */
+  gap: 10px; /* items ke beech space */
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between; /* text left, button right */
+  align-items: center;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+.line-through{
+    text-decoration: line-through;
+}
+.list{
+    color: #fff;
+    font-size: 20px;
+    font-weight: 800;
+    padding: 5px;
+}
+.col.form{
+    margin-top: 10px;
+}

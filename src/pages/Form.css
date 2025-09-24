@@ -1,0 +1,41 @@
+.form{
+      /* display: flex; */
+    justify-content: center;
+    align-items: center;
+}
+
+.col input {
+    width: 70%;
+    margin-top: 20px;
+    height: 50px;
+    border: none;
+    font-size: 15px;
+     padding: 12px;
+    color: #111111;
+    position: relative;
+    border-radius: 5px;
+}
+input:focus {
+  outline: none;  
+}
+
+.col button {
+    border: none;
+    position: relative;
+    width: 20%;
+    height: 50px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 18px;
+    background-color: #ff6347;
+    color: #ffffff;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.heading{
+    font-size: 23px;
+    padding: 5px 3px;
+     font-weight: 700;
+    color: #fff;
+    margin: 5px 0px;
+}

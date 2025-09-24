@@ -1,0 +1,42 @@
+export const data = [
+    {
+    question: "What is React?",
+    option1: "React is a JavaScript library for building user interfaces.  ",
+    option2: "React is a programming language.",
+    option3: "React is a database engine.",
+    option4: "None of these",
+    ans: 1,
+},
+ {
+    question: "What does my-react-app refer to in the following command?",
+    option1: "The type of app to create",
+    option2: "A reference to an existing app",
+    option3: "The name you want to use for the new app  ",
+    option4: "It create name.",
+    ans: 3,
+},
+ {
+    question: "What command is used to start the React local development server?",
+    option1: "npm start ",
+    option2: "npm run dev  ",
+    option3: "npm serve",
+    option4: "npm build",
+    ans: 2,
+},
+ {
+    question: "What is the default local host port that Vite uses for a React development server?",
+    option1: "3000",
+    option2: "8080",
+    option3: "5000",
+    option4: "5173",
+    ans: 4,
+},
+ {
+    question: "What is the children prop?",
+    option1: "A property that lets you nest components in other components ",
+    option2: "A property that lets you set an object as a property",
+    option3: "A property that lets you pass data to child components",
+    option4: "A property that adds child values to state",
+    ans: 1,
+},
+];
